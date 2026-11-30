@@ -51,8 +51,8 @@ A comprehensive university management system with a complete student-facing modu
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd university_management_system
+   git clone https://github.com/PremAnthati/University_Management_System.git
+   cd University_Management_System
    ```
 
 2. **Backend Setup**
@@ -206,8 +206,4 @@ This project is licensed under the MIT License.
 
 ## 📞 Support
 
-For support, please contact the development team or create an issue in the repository.# udms
-# udms
-# University_Management_System
-# University_Management_System
-# University
+For support, please contact the development team or create an issue in the repository.
